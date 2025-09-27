@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=PharmacyQueueDatabase
+comment1.params=
+comment1.target=PharmacyQueueDatabase()
+comment2.params=medicine
+comment2.target=void\ insertMedicine(Medicine)
+comment3.params=name\ description\ dosage\ expiryDate
+comment3.target=void\ updateMedicine(java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String)
+comment4.params=
+comment4.target=void\ traverse()
+comment5.params=
+comment5.target=void\ medList()
+comment6.params=name
+comment6.target=Medicine\ searchMedicine(java.lang.String)
+comment7.params=name
+comment7.target=void\ removeMedicine(java.lang.String)
+comment8.params=sortBy\ ascending
+comment8.target=void\ sortMedicines(java.lang.String,\ boolean)
+numComments=9

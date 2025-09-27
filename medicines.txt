@@ -1,0 +1,30 @@
+Aspirin,Pain relief,500mg,2024-12-31
+Paracetamol,Fever reduction,500mg,2024-11-30
+Ibuprofen,Inflammation reduction,200mg,2025-01-31
+Amoxicillin,Antibiotic,250mg,2023-10-15
+Ciprofloxacin,Antibiotic,500mg,2023-09-20
+Cetirizine,Allergy relief,10mg,2024-06-30
+Metformin,Diabetes control,500mg,2025-05-10
+Omeprazole,Acid reflux,20mg,2025-12-01
+Atorvastatin,Cholesterol control,10mg,2025-04-12
+Simvastatin,Cholesterol control,20mg,2024-07-21
+Lisinopril,Blood pressure control,10mg,2023-11-25
+Amlodipine,Blood pressure control,5mg,2024-08-17
+Losartan,Blood pressure control,50mg,2025-03-29
+Hydrochlorothiazide,Diuretic,25mg,2025-02-14
+Furosemide,Diuretic,40mg,2024-12-05
+Levothyroxine,Thyroid hormone,50mcg,2023-12-30
+Prednisone,Corticosteroid,10mg,2023-08-25
+Hydrocortisone,Corticosteroid,20mg,2024-01-15
+Warfarin,Anticoagulant,5mg,2025-06-19
+Clopidogrel,Antiplatelet,75mg,2024-04-10
+Ranitidine,Acid reducer,150mg,2023-09-05
+Famotidine,Acid reducer,20mg,2024-05-25
+Cimetidine,Acid reducer,200mg,2023-10-19
+Albuterol,Bronchodilator,100mcg,2024-07-01
+Salbutamol,Bronchodilator,100mcg,2025-01-11
+Fluticasone,Nasal spray,50mcg,2024-11-14
+Montelukast,Asthma control,10mg,2024-08-08
+Glipizide,Diabetes control,5mg,2025-03-13
+Glyburide,Diabetes control,5mg,2024-10-22
+Tolbutamide,Diabetes control,500mg,2024-09-12

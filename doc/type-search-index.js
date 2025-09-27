@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"<Unnamed>","l":"Medicine"},{"p":"<Unnamed>","l":"PharmacyLinkedListDatabase"},{"p":"<Unnamed>","l":"PharmacyLinkedListDatabaseApp"},{"p":"<Unnamed>","l":"PharmacyQueueDatabase"},{"p":"<Unnamed>","l":"PharmacyQueueDatabaseApp"},{"p":"<Unnamed>","l":"Queue"}];updateSearchResults();
